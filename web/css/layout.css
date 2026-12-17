@@ -1,0 +1,151 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #000;
+    margin: 0;
+    padding: 0;
+    background: #fff;
+}
+
+header {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 30px;
+    color: #000;
+    text-align: left;
+    background: #87cefa;
+    padding: 12px 32px;
+    margin-bottom: 25px;
+}
+
+header span {
+    margin: 0 6px 0 0;
+}
+
+header span:not(:last-child)::after {
+    content: " |";
+    color: #1b3f8f;
+}
+
+.main {
+    display: flex;
+    gap: 38px;
+    align-items: flex-start;
+    padding: 0 25px;
+}
+
+.graph {
+    flex: none;
+}
+
+.graph canvas {
+    border: 1px solid #ccc;
+    background: #fff;
+}
+
+form > .field {
+    margin-bottom: 18px;
+}
+
+form > .field label {
+    display: block;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+input[type="text"] {
+    padding: 8px 10px;
+    margin: 2px 0;
+    font-size: 15px;
+    border: 1px solid #767676;
+    border-radius: 2px;
+    width: 220px;
+}
+
+.radio-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.radio-group label {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 10px;
+    margin: 0;
+    border: 1px solid #767676;
+    border-radius: 2px;
+    cursor: pointer;
+    font-size: 15px;
+    background: #efefef;
+    color: #000;
+}
+
+.radio-group label:hover {
+    background: #e2e2e2;
+}
+
+.radio-group input[type="radio"] {
+    display: none;
+}
+
+.radio-group label:has(input:checked) {
+    background: #87cefa;
+    border-color: #4a9fd8;
+}
+
+#error {
+    color: #c0392b;
+    font-size: 13px;
+    min-height: 18px;
+    margin: 6px 0;
+}
+
+button[type="submit"] {
+    padding: 12px 20px;
+    margin-top: 40px;
+    font-size: 15px;
+    background: #efefef;
+    color: #000;
+    border: 1px solid #767676;
+    border-radius: 2px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover {
+    background: #e2e2e2;
+}
+
+.results {
+    max-width: 1000px;
+    margin: 30px 25px;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background: #add8e6;
+    color: #222;
+    font-size: 17px;
+}
+
+td {
+    font-size: 17px;
+    background: #fff;
+}
+
+td.hit {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+td.miss {
+    color: #c0392b;
+}
